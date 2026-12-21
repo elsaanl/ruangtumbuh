@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #FAF7F2;
+  --color-primary: #C77D63;
+  --color-primary-hover: #B56B52;
+  --color-primary-soft: #F7ECE6;
+  --color-secondary: #A3B18A;
+  --color-secondary-hover: #8E9E75;
+  --color-secondary-soft: #EEF1E8;
+  --color-accent: #F2C6B4;
+  --color-highlight: #E9C982;
+  --color-highlight-soft: #FBF4E2;
+  --color-text: #403831;
+  --color-text-secondary: #897F75;
+  --color-card: #FFFFFF;
+  --color-border: #EAE3DA;
+  --color-danger: #B85C4F;
+  --color-danger-soft: #F9EAE7;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --shadow-subtle: 0 2px 12px rgba(64, 56, 49, 0.04);
+  --shadow-card: 0 1px 3px rgba(64, 56, 49, 0.04), 0 4px 16px rgba(64, 56, 49, 0.03);
+}
+
+@theme inline {
+  --color-cream: #FAF7F2;
+  --color-terracotta: #C77D63;
+  --color-sage: #A3B18A;
+  --color-peach: #F2C6B4;
+  --color-muted-yellow: #E9C982;
+  --color-espresso: #403831;
+  --color-muted-brown: #897F75;
+  --color-warm-border: #EAE3DA;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-serif-heading {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFD6CA;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C7BCB0;
+}
+
+/* Subtle range input styling */
+input[type='range'].warm-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #EAE3DA;
+  outline: none;
+}
+
+input[type='range'].warm-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #C77D63;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(64, 56, 49, 0.2);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].warm-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+}
+
+input[type='range'].warm-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #C77D63;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(64, 56, 49, 0.2);
+  cursor: pointer;
+}
+
+/* Safe area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out;
+}
