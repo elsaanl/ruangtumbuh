@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules
 dist
 dist-ssr
@@ -8,3 +9,10 @@ dist-ssr
 .DS_Store
 *.log
 .vite
+=======
+# Object file
+*.o
+
+# Ada Library Information
+*.ali
+>>>>>>> 57fa23cbc306134149ecf9cacb6cae4dbb3ae286

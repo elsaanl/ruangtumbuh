@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ruang Tumbuh — Personal Daily Reflection & Growth Dashboard
 
 > *Make self-improvement easier, not another task to avoid.*
@@ -79,3 +80,7 @@ npm run typecheck  # Validasi tipe TypeScript
 npm run build      # Build produksi + generate PWA service worker
 npm run preview    # Pratinjau build produksi secara lokal
 ```
+=======
+# ruangtumbuh
+tracker personal
+>>>>>>> 57fa23cbc306134149ecf9cacb6cae4dbb3ae286
